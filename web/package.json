@@ -11,7 +11,7 @@
     "@types/jest": "^29.5.13",
     "@types/react": "^18.3.9",
     "@types/react-dom": "^18.3.0",
-    "axios": "^1.7.7",
+    "axios": "^1.13.5",
     "date-fns": "^4.1.0",
     "diff": "^7.0.0",
     "helm-react-ui": "github:gimlet-io/helm-react-ui#master",
